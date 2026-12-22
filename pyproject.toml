@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resepplain"
+version = "0.1.0"
+description = "Skala porsi resep dan daftar belanja gabungan, offline, tanpa dependensi."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Zainal Nuzuli"}]
+
+[project.scripts]
+resepplain = "resepplain.cli:main"
+
+[tool.setuptools]
+packages = ["resepplain"]
